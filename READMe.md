@@ -178,7 +178,7 @@ tests/              automated tests
 * I used sensible default settings rather than full hyperparameter tuning.
 * ## \## AI tool usage
 * ## 
-* ## As the assessment allows, I used Claude (Anthropic) on this project.
+* ## As the assessment allows, I used ChatGPT on this project.
 * ## 
 * ## \*\*AI-assisted:\*\* the Python source code, the Jupyter notebook, the charts,
 * ## the tests and the first drafts of the documentation.
