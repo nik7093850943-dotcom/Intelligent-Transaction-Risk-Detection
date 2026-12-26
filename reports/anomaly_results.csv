@@ -1,0 +1,4 @@
+detector,training rows,flagged,frauds caught,precision,recall,pr_auc,roc_auc
+Isolation Forest,170235,197,11,0.0558,0.1486,0.044,0.9491
+Local Outlier Factor,30000,302,39,0.1291,0.527,0.1105,0.9087
+One-Class SVM,10000,148,11,0.0743,0.1486,0.0643,0.9432
